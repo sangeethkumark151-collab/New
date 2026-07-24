@@ -1,2 +1,5 @@
-const m=14
+let m=14
 console.log(m)
+
+var a=16
+console.log(a)
